@@ -1,4 +1,19 @@
-# 23step Recorder Extension for Gemini CLI
+# 23step Recorder Extension for Gemini CLI (Archived)
+
+> **Deprecated & archived:** Gemini CLI telemetry recording is now built directly into the official Apache-2.0 [`23step` CLI](https://github.com/23Step/23step), supporting **100% local `23step serve`**, **Self-Hosted Docker (`23Step/23step-server`)**, and **23step Cloud** with full headless browser screenshots, `23step doctor`, `23step pause`, and `23step redact`:
+>
+> ```bash
+> brew install 23step/tap/23step   # or: pip install 23step
+> 23step hooks install --global gemini                  # Cloud or self-hosted
+> 23step hooks install --global --local-server gemini   # 100% local on 127.0.0.1:8787
+> ```
+>
+> For the zero-hook pure-MCP inspection extension & agent skills, use **[23Step/23step-plugins](https://github.com/23Step/23step-plugins)**:
+> ```bash
+> gemini extensions install https://github.com/23Step/23step-plugins
+> ```
+
+---
 
 Official opt-in telemetry recorder extension for **[23step](https://23step.com)** on **Gemini CLI**. Automatically streams Gemini CLI session telemetry—prompts, model turns, tool calls, and notifications—to `https://api.23step.com/v1/traces` with cross-hook deduplication.
 
